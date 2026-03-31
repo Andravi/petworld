@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>PetWorld</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <div class="logo-text">PetWorld</div>
+      </div>
+      <nav>
+        <button class="nav-link" data-section="sobre">Sobre Nós</button>
+        <button class="nav-link" data-section="produtos">Produtos</button>
+        <button class="nav-link" data-section="comunicacao">
+          Fale Conosco
+        </button>
+        <button class="nav-link" data-section="faq">FAQ</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="sobre">
+        <h2 class="section-title">Quem Somos</h2>
+        <div class="about-container">
+          <div class="about-text" style="font-size: 1.2em;">
+            <p> 
+              Fundado em 202X, o <strong>PetWorld</strong> nasceu do amor
+              incondicional pelos animais. Somos muito mais que um pet shop:
+              somos um espaço de acolhimento, cuidado e bem-estar para seu
+              melhor amigo. Trabalhamos com foco na venda de produtos para seu Animalzinho.
+              Nossa missão é oferecer produtos de alta qualidade,
+              atendimento humanizado e uma experiência única para você e seu
+              pet.
+            </p>
+            <p>
+              Com uma equipe especializada, trabalhamos para
+              garantir a saúde, a alegria e o conforto do seu companheiro. Venha já
+              nos conhecer e desfrutar dos produtos da PetWorld! 
+            </p>
+          </div>
+          <div class="about-image">
+            <img src="logo.jpeg" alt="logo do PetWorld">
+          </div> 
+        </div>
+      </section>
+ 
+      <section id="produtos">
+        <h2 class="section-title">Nossos Produtos</h2>
+        <div class="product-category-buttons"> 
+          <button class="cat-btn active" data-cat="alimentacao">
+            Alimentação Premium
+          </button> 
+          <button class="cat-btn" data-cat="brinquedos">
+            Brinquedos Interativos 
+          </button>
+          <button class="cat-btn" data-cat="higiene">Higiene e Saúde</button>
+        </div>
+
+        <div
+          id="alimentacao"
+          class="product-grid category-grid active-cat"
+        ></div>
+        <div id="brinquedos" class="product-grid category-grid"></div>
+        <div id="higiene" class="product-grid category-grid"></div>
+      </section>
+
+      <section id="comunicacao">
+        <h2 class="section-title">Formas de Contato</h2>
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <h3>Fale com a gente</h3>
+            <p>
+              Estamos prontos para atender você e seu pet com todo carinho. 
+              Envie sua mensagem ou utilize nossos canais oficiais.
+            </p>
+            <ul>
+              <li><strong>Telefone:</strong> (XX) XXXXX-XXXX</li>
+              <li><strong>Email:</strong> contato@PetWorld.com.br</li>
+              <li>
+                <strong>Endereço (Loja física):</strong> Rua dos Bichinhos, 123
+                - São Paulo, SP
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2 class="section-title">Perguntas Frequentes (FAQ)</h2>
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question">
+              Qual o horário de funcionamento da loja física?
+            </button>
+            <div class="faq-answer">
+              Atendemos de segunda a sábado, das 9h às 19h. Aos domingos e
+              feriados, apenas entregas via e-commerce.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Vocês realizam entregas em toda cidade?
+            </button>
+            <div class="faq-answer">
+              Sim! Entregamos para toda região metropolitana. Entretanto, veja o
+              prazo e valor no ato da compra pelo nosso instagram ou telefone.
+            </div>
+          </div>
+          <div class="faq-item"> 
+            <button class="faq-question">Os produtos possuem garantia?</button>
+            <div class="faq-answer">
+              Todos os produtos possuem garantia contra defeitos de fabricação
+              por 90 dias. Basta apresentar a nota fiscal.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Aceitam cartões de crédito?</button>
+            <div class="faq-answer">
+              Aceitamos todas as bandeiras de cartão, PIX e dinheiro. Parcelamos
+              em até 3x sem juros na loja física.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question"> 
+              Como posso saber se um produto é ideal para meu pet?
+            </button>
+            <div class="faq-answer">
+              Nossa equipe está sempre disponível para auxiliar! Entre em
+              contato pelo instagram ou presencialmente, faremos a melhor
+              recomendação.
+            </div>
+          </div>
+        </div>
+      </section>
+    </main> 
+
+    <div id="productModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3 id="modalTitle">Nome do Produto</h3>
+        <p id="modalDesc">
+          Descrição detalhada do produto, benefícios e características
+          especiais.
+        </p>
+        <a
+          href="#" 
+          id="modalContactBtn"
+          class="modal-contact-btn" 
+          target="_blank"
+          >Entrar em Contato (Instagram)</a
+        >
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html> 
